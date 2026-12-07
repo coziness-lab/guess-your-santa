@@ -216,7 +216,9 @@ function stageCard(s, i){
     <p>${formatText(s.intro)}</p>
     <h3>Подсказки про Санту</h3>
     ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
-    <ul>${s.hints.map(h => `<li>${esc(h)}</li>`).join("")}</ul>
+    ${s.hints?.length
+  ? `<ul>${s.hints.map(h => `<li>${esc(h)}</li>`).join("")}</ul>`
+  : ""}
     ${s.marks && s.marks.length ? `
   <h3>Особые приметы</h3>
   <p>${formatText(s.marks[0])}</p>
