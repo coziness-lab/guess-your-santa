@@ -95,7 +95,7 @@ const CONFIG = {
       riddle:"В коробке есть то, что носят, когда за окном минус. Цвет как у печенья к кофе."
     },
     {
-      code:"чай", gift:"чай", title:"Тепло",
+      code:"чай", gift:"чай", title:"Тепло", guess:true,
       intro:"Чай. Последний этап подсказок, и самый важный для поиска Санты: особые приметы подозреваемого. Если ты всё ещё подозреваешь половину агентства, это нормально.",
       note:"",
       marks:[
@@ -106,10 +106,6 @@ const CONFIG = {
        "**Собери все подсказки воедино. Возможно, тогда поймёшь, кто скрывается за твоим новогодним настроением.**"
     ],
       riddle:"В коробке набор пакетиков. Духи пахнут ярче, но люди перебивают этот аромат содержимым пакетиков."
-    },
-    {
-      final:true, gift:"коробка", title:"Финал",
-      intro:"Коробка у тебя. Осталось два вопроса: кто Санта и что внутри. Сначала ответь, потом смотри, насколько угадала."
     }
   ],
 
@@ -209,16 +205,17 @@ function visible(){
 }
 
 function stageCard(s, i){
+  if(s.guess && state.done) return finishCard(s, i);
   if(s.final) return finalCard(s, i);
   return `<section class="card">
     <div class="tag">Этап ${i+1} · ${esc(s.gift)}</div>
     <h2>${esc(s.title)}</h2>
     <p>${formatText(s.intro)}</p>
-    <h3>Подсказки про Санту</h3>
-    ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
-    ${s.hints?.length
-  ? `<ul>${s.hints.map(h => `<li>${esc(h)}</li>`).join("")}</ul>`
-  : ""}
+    ${s.hints?.length ? `
+  <h3>Подсказки про Санту</h3>
+  ${s.note ? `<p class="note">${esc(s.note)}</p>` : ""}
+  <ul>${s.hints.map(h => `<li>${esc(h)}</li>`).join("")}</ul>
+` : ""}
     ${s.marks && s.marks.length ? `
   <h3>Особые приметы</h3>
   <p>${formatText(s.marks[0])}</p>
@@ -226,10 +223,31 @@ function stageCard(s, i){
   <p>${formatText(s.marks[s.marks.length - 1])}</p>
 ` : ""}
     <h3>Подсказки про финальный подарок</h3>
-    <p class="riddle">${esc(s.riddle)}</p>
-  </section>`;
+<p class="riddle">${esc(s.riddle)}</p>
+
+${s.guess ? `
+  <h3>И последний вопрос: кто твой Санта?</h3>
+  <p>Выбери того, кто, по твоему мнению, всё это время готовил для тебя подарки. **У тебя будет только одна попытка**.</p>
+  <div class="chips">
+    ${CONFIG.suspects.map(n =>
+      `<button class="chip ${state.santa===n?"sel":""}" data-act="pick" data-name="${esc(n)}">${esc(n)}</button>`
+    ).join("")}
+  </div>
+  <button class="btn" data-act="submit-guess" ${state.santa ? "" : "disabled"}>Сделать выбор</button>
+` : ""}
+
+</section>`;
 }
 
+function finishCard(s, i){
+  return `<section class="card">
+    <div class="tag">Финал · cozy santa</div>
+    <h2>Твой выбор принят!</h2>
+    <p>Ты сделала свой выбор. Угадала или нет — узнаем уже совсем скоро!</p>
+    <p>Спасибо тебе за уделённое время, мне было приятно делать этот небольшой интерактив для тебя.</p>
+    <p>С наступающим, оторвись на корпоративе и хорошо проведи январские праздники, на cozy vibe ❤</p>
+  </section>`;
+}  
 function finalCard(s, i){
   if(state.done) return resultCard(s, i);
   const sus = CONFIG.suspects.map(n =>
@@ -338,6 +356,11 @@ document.addEventListener("click", async e => {
     const id = t.dataset.id;
     state.items = t.checked ? state.items.concat(id) : state.items.filter(x => x !== id);
     save();
+  } else if(act === "submit-guess"){
+    if(!state.santa || state.done) return;
+    state.done = true;
+    save();
+    render();  
   } else if(act === "check"){
     if(!state.santa) return;
     state.done = true; save(); render();
