@@ -361,7 +361,9 @@ if (!vis.some(o => o.s.guess)) {
   h += board();
 }
   }
+  if (!vis.some(o => o.s.guess)) {
   h += codeBox();
+}
   h += `<p class="small">Всё, что ты открыла и отметила, сохраняется само: в браузере и в адресе этой страницы. Если откроешь игру на другом устройстве, воспользуйся ссылкой с прогрессом.</p>
     <p class="small"><button class="link" data-act="copy">Скопировать ссылку с прогрессом</button><button class="link" data-act="reset">Начать заново</button></p>
     ${info ? `<p class="small">${esc(info)}</p>` : ""}`;
