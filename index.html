@@ -128,7 +128,10 @@ let finalData = null;
 let msg = "", info = "";
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const stageIndex = c => CONFIG.stages.findIndex(s => s.code && s.code === String(c||"").trim().toLowerCase());
+const stageIndex = c =>
+  CONFIG.stages.findIndex(
+    s => s.code && s.code.toLowerCase() === String(c || "").trim().toLowerCase()
+  );
 const hasCrypto = () => !!(window.crypto && window.crypto.subtle);
 const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
