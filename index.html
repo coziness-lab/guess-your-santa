@@ -63,6 +63,18 @@ label.item{display:flex;gap:10px;align-items:center;margin:0 0 8px;cursor:pointe
 .finish-screen p{
   margin-bottom:14px;
 }
+  .finish-message {
+  margin-top: 28px;
+  padding: 22px 20px;
+  background: #f3eee6;
+  border: 1px solid rgba(120, 100, 75, 0.12);
+  border-radius: 16px;
+  text-align: left;
+}
+
+.finish-message p:last-child {
+  margin-bottom: 0;
+}
 </style>
 </head>
 <body>
@@ -250,7 +262,7 @@ function stageCard(s, i){
 
 ${s.guess ? `
   <div class="guess-section">
-    <h2>И последний вопрос: кто твой Санта?</h2>
+    <h2>И главный вопрос: кто твой Санта?</h2>
     <p>Выбери того, кто, по твоему мнению, всё это время готовил для тебя подарки. <strong>У тебя будет только одна попытка.</strong></p>
 
     <div class="chips">
@@ -273,8 +285,11 @@ function finishCard(){
     <section class="finish-screen">
       <h2>Твой выбор принят!</h2>
       <p>Ты сделала свой выбор. Угадала или нет — узнаем уже совсем скоро!</p>
-      <p>Спасибо тебе за уделённое время, мне было приятно делать этот небольшой интерактив для тебя.</p>
-      <p>С наступающим, оторвись на корпоративе и хорошо проведи январские праздники, на cozy vibe ❤</p>
+     <div class="finish-message">
+  <p>Спасибо тебе за уделённое время, мне было приятно делать этот небольшой интерактив для тебя.</p>
+  <p>В новом году я хочу пожелать тебе не терять блеск в глазах, продолжать заряжаться и заряжать людей вокруг себя. Ты большая молодец и всё у тебя обязательно получится!</p>
+  <p>С наступающим, оторвись на корпоративе и хорошо проведи январские праздники, на cozy vibe ❤</p>
+</div>
     </section>
   `;
 } 
