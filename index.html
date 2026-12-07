@@ -40,6 +40,29 @@ label.item{display:flex;gap:10px;align-items:center;margin:0 0 8px;cursor:pointe
 .ok{color:var(--ok)}.no{color:var(--no)}
 .small{font-size:13px;color:var(--muted)}
 .link{background:none;border:0;color:var(--muted);text-decoration:underline;font:inherit;font-size:13px;cursor:pointer;padding:0;margin-right:12px}
+.guess-section{
+  border-top:1px solid var(--line);
+  margin-top:24px;
+  padding-top:18px;
+}
+.guess-section h2{
+  font-size:20px;
+  font-weight:500;
+  margin:4px 0 8px;
+}
+.finish-screen{
+  min-height:70vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  text-align:center;
+}
+.finish-screen h2{
+  margin-bottom:18px;
+}
+.finish-screen p{
+  margin-bottom:14px;
+}
 </style>
 </head>
 <body>
@@ -226,28 +249,35 @@ function stageCard(s, i){
 <p class="riddle">${esc(s.riddle)}</p>
 
 ${s.guess ? `
-  <h3>И последний вопрос: кто твой Санта?</h3>
-  <p>Выбери того, кто, по твоему мнению, всё это время готовил для тебя подарки. **У тебя будет только одна попытка**.</p>
-  <div class="chips">
-    ${CONFIG.suspects.map(n =>
-      `<button class="chip ${state.santa===n?"sel":""}" data-act="pick" data-name="${esc(n)}">${esc(n)}</button>`
-    ).join("")}
+  <div class="guess-section">
+    <h2>И последний вопрос: кто твой Санта?</h2>
+    <p>Выбери того, кто, по твоему мнению, всё это время готовил для тебя подарки. <strong>У тебя будет только одна попытка.</strong></p>
+
+    <div class="chips">
+      ${CONFIG.suspects
+        .filter(n => !state.struck.includes(n))
+        .map(n =>
+          `<button class="chip ${state.santa===n?"sel":""}" data-act="pick" data-name="${esc(n)}">${esc(n)}</button>`
+        ).join("")}
+    </div>
+
+    <button class="btn" data-act="submit-guess" ${CONFIG.suspects.filter(n => !state.struck.includes(n)).includes(state.santa) ? "" : "disabled"}>Сделать выбор</button>
   </div>
-  <button class="btn" data-act="submit-guess" ${state.santa ? "" : "disabled"}>Сделать выбор</button>
 ` : ""}
 
 </section>`;
 }
 
-function finishCard(s, i){
-  return `<section class="card">
-    <div class="tag">Финал · cozy santa</div>
-    <h2>Твой выбор принят!</h2>
-    <p>Ты сделала свой выбор. Угадала или нет — узнаем уже совсем скоро!</p>
-    <p>Спасибо тебе за уделённое время, мне было приятно делать этот небольшой интерактив для тебя.</p>
-    <p>С наступающим, оторвись на корпоративе и хорошо проведи январские праздники, на cozy vibe ❤</p>
-  </section>`;
-}  
+function finishCard(){
+  return `
+    <section class="finish-screen">
+      <h2>Твой выбор принят!</h2>
+      <p>Ты сделала свой выбор. Угадала или нет — узнаем уже совсем скоро!</p>
+      <p>Спасибо тебе за уделённое время, мне было приятно делать этот небольшой интерактив для тебя.</p>
+      <p>С наступающим, оторвись на корпоративе и хорошо проведи январские праздники, на cozy vibe ❤</p>
+    </section>
+  `;
+} 
 function finalCard(s, i){
   if(state.done) return resultCard(s, i);
   const sus = CONFIG.suspects.map(n =>
@@ -310,6 +340,13 @@ function codeBox(){
 
 function render(){
   const vis = visible();
+
+  if(state.done && vis.some(o => o.s.guess)){
+    document.getElementById("app").innerHTML = finishCard();
+    window.scrollTo(0, 0);
+    return;
+  }
+
   const dots = CONFIG.stages.map((s,i) => `<i class="${(i<=state.max && (!s.final || finalData))?"on":""}"></i>`).join("");
   let h = `<div class="logo">cozy santa<span class="dot">.</span></div>
     <div class="sub">маленькая игра с элементами детективных записок на декабрь</div>
@@ -320,7 +357,7 @@ function render(){
   } else {
  h += vis.map(o => stageCard(o.s, o.i)).join("");
 
-if (!vis.some(o => o.s.final)) {
+if (!vis.some(o => o.s.guess)) {
   h += board();
 }
   }
@@ -351,16 +388,21 @@ document.addEventListener("click", async e => {
     state.struck = state.struck.includes(n) ? state.struck.filter(x => x !== n) : state.struck.concat(n);
     save(); render();
   } else if(act === "pick"){
-    state.santa = t.dataset.name; save(); render();
+    const n = t.dataset.name;
+    if(state.struck.includes(n)) return;
+    state.santa = n;
+    save();
+    render();
   } else if(act === "item"){
     const id = t.dataset.id;
     state.items = t.checked ? state.items.concat(id) : state.items.filter(x => x !== id);
     save();
   } else if(act === "submit-guess"){
-    if(!state.santa || state.done) return;
+    const available = CONFIG.suspects.filter(n => !state.struck.includes(n));
+    if(!available.includes(state.santa) || state.done) return;
     state.done = true;
     save();
-    render();  
+    render(); 
   } else if(act === "check"){
     if(!state.santa) return;
     state.done = true; save(); render();
