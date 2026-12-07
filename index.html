@@ -278,9 +278,9 @@ function board(){
 
 function codeBox(){
   return `<section class="card">
-    <h3>Новая открытка?</h3>
-    <p class="small">Отсканируй QR или впиши слово с открытки.</p>
-    <input id="codeInput" type="text" placeholder="слово с открытки" autocomplete="off">
+    <h3>Новый подарок?</h3>
+    <p class="small">Скорее введи его название!</p>
+    <input id="codeInput" type="text" placeholder="например: свеча, чулки, варежки" autocomplete="off">
     <button class="btn" data-act="code">Открыть</button>
     ${msg ? `<p class="no">${esc(msg)}</p>` : ""}
   </section>`;
@@ -290,11 +290,11 @@ function render(){
   const vis = visible();
   const dots = CONFIG.stages.map((s,i) => `<i class="${(i<=state.max && (!s.final || finalData))?"on":""}"></i>`).join("");
   let h = `<div class="logo">cozy santa<span class="dot">.</span></div>
-    <div class="sub">маленькая игра на декабрь</div>
+    <div class="sub">маленькая игра с элементами детективных записок на декабрь</div>
     <div class="steps">${dots}</div>`;
   if(!vis.length){
     h += `<section class="card"><h2>Привет!</h2>
-      <p>Если ты здесь, значит у тебя в руках открытка с QR-кодом. Отсканируй её или впиши слово с открытки ниже.</p></section>`;
+      <p>Если ты здесь, значит у тебя в руках открытка с QR-кодом. Посмотри, что у тебя в руках и введи название подарка в поле ниже.</p></section>`;
   } else {
     h += vis.map(o => stageCard(o.s, o.i)).join("");
     h += board();
