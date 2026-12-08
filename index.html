@@ -112,6 +112,7 @@ const CONFIG = {
   /* коды в QR: https://твой-сайт/?k=cocoa  и т.д. Код финала здесь не хранится, он есть только в make-final.html и в QR из коробки */
   stages: [
     {
+      aliases:["какао","cocoa","горячий шоколад","маршмеллоу","маршмелоу","зефир"],
       code:"какао", gift:"какао с маршмеллоу", title:"Начало",
       intro:"Привет!🎅 Это игра с одним правилом: выигрывать необязательно. Пей какао, читай подсказки и тихо подозревай всех. Кто тебя греет в декабре, выяснится 25-го числа, **но может ты сможешь решить эту задачку раньше?**",
       note:"",
@@ -123,6 +124,7 @@ const CONFIG = {
       riddle:"Будет вещь цвета молочной пенки на капучино. Надевается через голову, сидит свободно, а на груди написано что-то про настроение."
     },
     {
+      aliases:["свеч","candle","аромасвеч","ароматическая","ароматизированная"],
       code:"свеча", gift:"аромасвеча", title:"Свет",
       intro:"Свеча. Зажигать при чтении подсказок необязательно, но вайб задаёт. Теперь будет сложнее: появился подвох.",
       note:"Одна из четырёх подсказок ниже враньё. Какая, решай сама.",
@@ -135,6 +137,7 @@ const CONFIG = {
       riddle:"В коробке есть то, что носят, когда за окном минус. Цвет как у печенья к кофе."
     },
     {
+      aliases:["чай","чая","чаю","чаем","чаёк","чаек","tea","заварка","чайный"],
       code:"чай", gift:"чай", title:"Тепло", guess:true,
       intro:"Чай. Последний этап подсказок, и самый важный для поиска Санты: особые приметы подозреваемого. Если ты всё ещё подозреваешь половину агентства, это нормально.",
       note:"",
@@ -163,7 +166,15 @@ let msg = "", info = "";
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const formatText = s =>
   esc(s).replace(/\*\*(.*?)\*\*/g, "<strong>$1</strong>");
-const stageIndex = c => CONFIG.stages.findIndex(s => s.code && String(s.code).trim().toLowerCase() === String(c || "").trim().toLowerCase());
+const norm = s => String(s || "").toLowerCase().replace(/ё/g, "е").replace(/[^a-zа-я0-9\s-]/g, " ").replace(/\s+/g, " ").trim();
+const stageIndex = c => {
+  const x = norm(c);
+  if(!x) return -1;
+  return CONFIG.stages.findIndex(s => {
+    const list = [s.code].concat(s.aliases || []).filter(Boolean).map(norm).filter(Boolean);
+    return list.some(a => x === a || x.includes(a));
+  });
+};
 const hasCrypto = () => !!(window.crypto && window.crypto.subtle);
 const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
