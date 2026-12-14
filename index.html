@@ -8,7 +8,7 @@
 <title>Последнее отправление — дело № 2512</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --night:#26343a;--night2:#34454a;--paper:#f3ead9;--paper2:#fbf6eb;
@@ -107,6 +107,8 @@ p:last-child{margin-bottom:0}
 .finish .eyebrow{user-select:none;touch-action:manipulation}
 .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
 .hero,.location{background:var(--night)}.hero>svg,.location>svg{visibility:hidden}.nopic>svg{visibility:visible}
+  *{font-family:"Comfortaa",sans-serif!important}
+body{font-size:15px}
 </style>
 </head>
 <body>
@@ -277,7 +279,7 @@ const remaining=CONFIG.suspects;
 return `<section class="paper-card"><div class="location">${locations[4]()}${pic("archive")}<span>Архив станции</span></div><div class="tag">Заключение архивариуса</div><h2>Отправление восстановлено</h2><p>Маршрут восстановлен, записи сопоставлены, а повторяющиеся знаки наконец сложились в одну историю. Теперь у тебя есть достаточно сведений, чтобы сделать вывод.</p><div class="document"><div class="doc-title">Четыре знака на полях</div><p>Сначала это казалось случайными рисунками: оттиск демона в маске на журнале, засушенные цветы в старой карточке, четыре звена на карте и маленький пират в соломенной шляпе в гостевой книге. Но все они сделаны одной рукой — и каждый появился там, где оставался след неизвестного посетителя.</p><div class="symbol-strip"><div class="symbol"><span class="symbol-mark">👹</span><small>Демон в маске</small></div><div class="symbol"><span class="symbol-mark">❀</span><small>Цветы с необычной судьбой</small></div><div class="symbol"><span class="symbol-mark">${chainIcon}</span><small>Четыре сцепленных звена</small></div><div class="symbol"><span class="symbol-mark">🏴‍☠️</span><small>Пират в соломенной шляпе</small></div></div></div><p class="lead">Остался последний вопрос: кто всё это время собирал для тебя эту посылку?</p><p class="small">Выбери одного человека. После подтверждения изменить ответ уже не получится.</p><div class="suspects">${remaining.map(n=>`<button class="chip ${state.choice===n?"chosen":""}" data-choice="${esc(n)}">${esc(n)}</button>`).join("")}</div><button class="btn" id="submitChoice" ${state.choice?"":"disabled"}>Зафиксировать версию</button><div class="feedback" id="choiceFeedback"></div></section>`;
 }
 function finish(){
-return `<div class="finish"><div class="eyebrow">Дело № 2512 · закрыто</div><h1 class="brand">Твой выбор принят</h1><p class="lead">Ты восстановила маршрут, изучила документы и сделала свой вывод.</p><div class="letter"><div class="tag">Личное сообщение отправителя</div><p>Спасибо тебе за уделённое время. Мне было приятно собрать для тебя эту небольшую историю. Я не знаю почему, но мне показалось, что если бы ты когда-то играла в игры, то это были бы игры про Ненси Дрю. Поэтому я постарался поймать тот же настрой и завернуть его в небольшую историю.</p><p>В новом году хочу пожелать тебе не терять блеск в глазах, продолжать заряжаться и заряжать людей вокруг себя. Ты большая молодец, и я искренне желаю, чтобы всё задуманное получилось.</p><p>Пусть впереди будет побольше поводов улыбаться, уютных вечеров и приятных неожиданностей.</p><p>С наступающим! Хорошо проведи корпоратив и январские праздники ❤</p><p class="hand">Твой тайный отправитель</p></div><p class="small">Окончательная проверка личности отправителя состоится при вручении.</p></div>`;
+return `<div class="finish"><div class="eyebrow">Дело № 2512 · закрыто</div><h1 class="brand">Твой выбор принят</h1><p class="lead">Ты восстановила маршрут, изучила документы и сделала свой вывод.</p><div class="letter"><div class="tag">Личное сообщение отправителя</div><p>Спасибо тебе за уделённое время. Мне было приятно собрать для тебя эту небольшую историю. Я не знаю почему, но мне показалось, что если бы ты когда-то играла в игры, то это были бы игры про Нэнси Дрю. Поэтому я постарался поймать тот же настрой и завернуть его в небольшую историю.</p><p>В новом году хочу пожелать тебе не терять блеск в глазах, продолжать заряжаться и заряжать людей вокруг себя. Ты большая молодец, и я искренне желаю, чтобы всё задуманное получилось.</p><p>Пусть впереди будет побольше поводов улыбаться, уютных вечеров и приятных неожиданностей.</p><p>С наступающим! Хорошо проведи корпоратив и январские праздники ❤</p><p class="hand">Твой тайный отправитель</p></div><p class="small">Окончательная проверка личности отправителя состоится при вручении.</p></div>`;
 }
 function allowed(v){
   if(["intro","notebook","suspects"].includes(v))return true;
