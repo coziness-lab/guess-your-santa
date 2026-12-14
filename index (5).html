@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#26343a">
+<title>Последнее отправление — дело № 2512</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#26343a;--night2:#34454a;--paper:#f3ead9;--paper2:#fbf6eb;
+  --ink:#302923;--muted:#796d60;--red:#823d42;--green:#536b5c;
+  --gold:#b58a4e;--line:#d8c9ae;--shadow:0 12px 35px rgba(34,28,21,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:16px/1.65 "PT Serif",Georgia,serif}
+button{font:inherit}
+.shell{max-width:760px;margin:0 auto;min-height:100vh;background:var(--paper);box-shadow:0 0 70px #1118;padding:26px 22px 60px}
+.masthead{text-align:center;padding:8px 0 22px}
+.eyebrow,.tag,.micro{font-family:"DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.13em;font-size:10px;font-weight:700;color:var(--green)}
+.brand{font:600 clamp(30px,7vw,46px)/1.12 "Playfair Display",serif;margin:9px 0 6px;color:var(--night)}
+.subtitle{color:var(--muted);font:12px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.hero{position:relative;overflow:hidden;border-radius:4px;background:var(--night);margin:0 0 20px}
+.hero svg{width:100%;height:auto;display:block}
+.hero-caption{position:absolute;left:0;right:0;bottom:0;padding:38px 20px 17px;color:#fff;background:linear-gradient(transparent,#172329dd);font:italic 15px "PT Serif",serif}
+.rule{height:1px;background:var(--line);margin:22px 0}
+.progress-wrap{display:flex;align-items:center;gap:12px;margin:0 0 22px;font:11px "DM Sans",sans-serif;color:var(--muted)}
+.progress{height:4px;background:#dfd3bf;flex:1;border-radius:9px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--red);transition:width .3s}
+.paper-card{background:var(--paper2);border:1px solid var(--line);padding:20px;margin:0 0 16px;box-shadow:var(--shadow);position:relative}
+.paper-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--gold);opacity:.65}
+.case-nav{position:sticky;top:0;z-index:20;display:flex;gap:8px;align-items:center;justify-content:center;padding:9px 6px;margin:0 -4px 16px;background:#26343aee;backdrop-filter:blur(8px);border-bottom:1px solid #b58a4e;color:#f3ead9;font:11px "DM Sans",sans-serif}
+.case-nav a{color:#f3ead9;text-decoration:none;padding:5px 8px;border:1px solid #ffffff35;border-radius:2px}.case-nav a:hover{background:#ffffff18}
+.hint-box{margin-top:10px;padding:10px 12px;background:#f8f0df;border-left:2px solid var(--gold);font:12px/1.55 "DM Sans",sans-serif;color:#51463b}
+.symbol-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.symbol{border:1px solid var(--line);background:#f8f0df;padding:10px 5px;text-align:center;min-height:92px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.symbol-mark{font-size:25px;line-height:1}.symbol small{font:10px/1.35 "DM Sans",sans-serif;color:var(--muted)}
+@media(max-width:520px){.case-nav{justify-content:flex-start;overflow-x:auto}.symbol-strip{gap:5px}.symbol{padding:7px 3px}.symbol-mark{font-size:21px}.symbol small{font-size:9px}}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.2}
+h2{font-size:25px;margin:5px 0 12px}
+h3{font-size:17px;margin:20px 0 8px}
+p{margin:0 0 13px}
+p:last-child{margin-bottom:0}
+.lead{font-size:18px;line-height:1.55}
+.muted{color:var(--muted)}
+.small{font:12px/1.6 "DM Sans",sans-serif;color:var(--muted)}
+.tag{margin-bottom:7px}
+.chapter-head{display:flex;align-items:center;gap:12px;margin:28px 0 12px}
+.chapter-number{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--red);font:600 14px "Playfair Display",serif;flex:none}
+.chapter-title{font:600 20px "Playfair Display",serif}
+.chapter-sub{font:10px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.document{background:#f8f0df;border:1px solid #d7c6a5;padding:17px 18px;margin:15px 0;position:relative}
+.document:after{content:"";position:absolute;inset:5px;border:1px solid #d9c9ad;pointer-events:none}
+.doc-top{display:flex;justify-content:space-between;gap:10px;font:10px "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.doc-title{text-align:center;font:600 19px "Playfair Display",serif;margin-bottom:12px}
+.doc-body{position:relative;z-index:1}
+.hand{font-style:italic;color:#57483b}
+.stamp-mark{display:inline-block;border:2px solid var(--red);color:var(--red);padding:3px 7px;transform:rotate(-5deg);font:700 10px "DM Sans",sans-serif;letter-spacing:.1em}
+.game-panel{border:1px solid var(--line);background:#eee4d2;padding:15px;margin:15px 0}
+.game-title{font:700 10px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:9px}
+.action-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn,.option{border:1px solid var(--red);background:var(--red);color:#fff;padding:10px 15px;border-radius:3px;cursor:pointer;font:600 12px "DM Sans",sans-serif;transition:.15s}
+.btn:hover,.option:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn.secondary{background:transparent;color:var(--red)}
+.btn:disabled{opacity:.45;cursor:default;transform:none}
+.option{background:var(--paper2);color:var(--ink);border-color:var(--line);font-weight:500}
+.option.selected{background:var(--green);color:white;border-color:var(--green)}
+.option.wrong{border-color:var(--red);color:var(--red)}
+.option-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.feedback{font:12px "DM Sans",sans-serif;color:var(--green);margin-top:10px;min-height:18px}
+.locked{opacity:.65}
+.reveal{border-left:2px solid var(--gold);padding:10px 0 10px 15px;margin:16px 0;color:#51463b}
+.reveal strong{color:var(--red)}
+.evidence-list{display:grid;gap:9px;margin:12px 0}
+.evidence{display:flex;gap:10px;align-items:flex-start;background:#f5eddf;padding:10px;border:1px solid var(--line)}
+.evidence .num{font:700 11px "DM Sans",sans-serif;color:var(--red);padding-top:2px}
+.notebook{background:var(--night);color:#f4ead8;padding:18px;margin:20px 0;border-radius:3px}
+.notebook h3{color:#f4ead8;margin:0 0 12px}
+.notebook .tag{color:#d6b77e}
+.notebook p{font-size:14px;color:#e5d8c3}
+.suspects{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 10px;border-radius:2px;font:12px "DM Sans",sans-serif;cursor:pointer}
+.chip.struck{text-decoration:line-through;opacity:.35}
+.chip.chosen{background:var(--green);border-color:var(--green);color:#fff}
+.footer{text-align:center;padding:20px 0 0;color:var(--muted);font:11px "DM Sans",sans-serif}
+.link-btn{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer;font:11px "DM Sans",sans-serif;padding:5px}
+.finish{min-height:65vh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.finish .letter{background:#f8f0df;border:1px solid var(--line);padding:24px;text-align:left;margin:18px 0}
+.finish .letter p{margin-bottom:14px}
+.hidden{display:none!important}
+@media(max-width:520px){.shell{padding:18px 14px 42px}.paper-card{padding:17px}.option-grid{grid-template-columns:1fr}}
+.topbar{text-align:center;padding:0 0 12px}.topbar .brand{font-size:24px;margin:2px 0 0}
+.case-nav{flex-wrap:wrap}
+.case-nav button{color:#f3ead9;background:none;border:1px solid #ffffff35;border-radius:2px;padding:5px 9px;cursor:pointer;font:11px "DM Sans",sans-serif}
+.case-nav button.active{background:#b58a4e;border-color:#b58a4e;color:#201a14;font-weight:700}
+.case-nav button:disabled{opacity:.35;cursor:default}
+.case-nav .sep{width:1px;height:18px;background:#ffffff35}
+.location{position:relative;margin:-20px -20px 18px;background:var(--night)}
+.location svg{display:block;width:100%;height:auto}
+.location span{position:absolute;left:12px;bottom:10px;background:#172329d9;color:#f3ead9;padding:3px 10px;font:700 10px "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.next-row{display:flex;justify-content:flex-end;margin-top:16px}
+@media(max-width:520px){.location{margin:-17px -17px 16px}.case-nav{justify-content:center;overflow:visible}.case-nav .sep{display:none}}
+.finish .eyebrow{user-select:none;touch-action:manipulation}
+.pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+</style>
+</head>
+<body>
+<main class="shell" id="app"></main>
+<script>
+const CONFIG={
+  suspects:[
+    "Андрей Иванов","Герман Ермолаев","Юлия Флоренова","Кристина Горгун","Александра Торовина","Марина Якупова",
+    "Настя Панченко","Анжела Журавлёва","Никита Смирнов","Полина Петренко","Полина Шинкаренко","Ангелина Замиралова",
+    "Светлана Брагина","Арина Крылосова","Аришка Гизатуллина","Лера Мякушко","Анастасия Смирнова",
+    "Мария Трубеева","Анастасия Власова","Вероника Образцова","Маша Задирако","Екатерина Овчинникова"
+  ],
+  correct:"Никита Смирнов",
+  recipientMessage:"На твоё имя поступило отправление без обратного адреса. На бирке — короткая инструкция: «Вручить лично. До наступления праздника». В графе отправителя стоит прочерк, а номер маршрута ведёт к станции, которой нет на современных картах."
+};
+const KEY="lastpost.case2512.v1";
+const DEFAULT={step:0,solved:[],struck:[],choice:null,finished:false,view:"intro"};
+let state={...DEFAULT};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function load(){try{return {...DEFAULT,...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch(e){return {...DEFAULT}}}
+function scene(){
+return `<svg viewBox="0 0 720 245" role="img" aria-label="Заснеженная железнодорожная станция">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#25343c"/><stop offset="1" stop-color="#61717a"/></linearGradient><linearGradient id="glow"><stop stop-color="#f1c77c"/><stop offset="1" stop-color="#b66c43"/></linearGradient></defs>
+<rect width="720" height="245" fill="url(#sky)"/><circle cx="580" cy="48" r="22" fill="#e8d9b8" opacity=".9"/>
+<path d="M0 153L105 72l82 81 110-106 110 107 102-88 110 87 101-64v156H0Z" fill="#43565d"/>
+<path d="M0 188L120 128l95 49 118-76 120 86 110-64 157 69v53H0Z" fill="#d9d8cd"/>
+<path d="M65 138h210v85H65z" fill="#7c4a3e"/><path d="M48 143l122-70 123 70z" fill="#d6d1c4"/>
+<path d="M335 120h235v103H335z" fill="#60483d"/><path d="M315 127l137-79 140 79z" fill="#d7d0c1"/>
+<g fill="url(#glow)"><rect x="91" y="166" width="31" height="39"/><rect x="148" y="166" width="31" height="39"/><rect x="205" y="166" width="31" height="39"/><rect x="370" y="151" width="35" height="45"/><rect x="430" y="151" width="35" height="45"/><rect x="490" y="151" width="35" height="45"/></g>
+<path d="M0 222h720" stroke="#514d48" stroke-width="5"/><path d="M0 234h720" stroke="#9a9285" stroke-width="3"/>
+<g fill="#fff" opacity=".85">${Array.from({length:45},(_,i)=>`<circle cx="${(i*137)%720}" cy="${(i*61)%180}" r="${i%4===0?2:1.2}"/>`).join("")}</g>
+<text x="360" y="28" fill="#f3ead9" text-anchor="middle" font-family="Georgia" font-size="12" letter-spacing="4">ВАЛЬДХЕЙМ · СЕВЕРНАЯ ЛИНИЯ</text></svg>`;
+}
+const chainIcon=`<svg viewBox="0 0 92 28" width="62" height="25" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4"><rect x="3" y="7" width="27" height="14" rx="7"/><rect x="23" y="7" width="27" height="14" rx="7"/><rect x="43" y="7" width="27" height="14" rx="7"/><rect x="63" y="7" width="27" height="14" rx="7"/></svg>`;
+function frame(label,body){return `<svg viewBox="0 0 720 245" role="img" aria-label="${label}">${body}</svg>`}
+function interior(wall,floor){return `<rect width="720" height="245" fill="${wall}"/><rect y="185" width="720" height="60" fill="${floor}"/><path d="M0 185h720" stroke="#1d1a18" stroke-width="3" opacity=".5"/><path d="M0 214h720M120 185l-30 60M300 185l-10 60M460 185l12 60M620 185l32 60" stroke="#000" opacity=".15" stroke-width="2"/>`}
+function windowArt(x,y,w,h){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#263a4a" stroke="#c9b48e" stroke-width="6"/><path d="M${x+w/2} ${y}v${h}M${x} ${y+h/2}h${w}" stroke="#c9b48e" stroke-width="4"/>${Array.from({length:12},(_,i)=>`<circle cx="${x+8+(i*47)%(w-16)}" cy="${y+8+(i*29)%(h-16)}" r="2" fill="#fff" opacity=".8"/>`).join("")}`}
+function lamp(x,y){return `<circle cx="${x}" cy="${y}" r="46" fill="#f1c77c" opacity=".16"/><path d="M${x} 0v${y-12}" stroke="#2a2420" stroke-width="3"/><path d="M${x-20} ${y}q20-30 40 0z" fill="#2a2420"/><circle cx="${x}" cy="${y+4}" r="6" fill="#ffe0a0"/>`}
+const locations=[
+()=>frame("Дежурная комната станции",interior("#5b4a40","#3d2f28")+windowArt(60,40,150,100)+lamp(360,62)
+ +`<circle cx="530" cy="70" r="32" fill="#efe4cc" stroke="#2a2420" stroke-width="6"/><path d="M530 70V50M530 70l15 8" stroke="#2a2420" stroke-width="4"/><path d="M230 150h260v14H230z" fill="#8a6445"/><path d="M248 164v60M470 164v60" stroke="#6b4c35" stroke-width="12"/><path d="M300 150l12-20 50 6v14zM362 136l50-6 14 20h-64z" fill="#f3ead9"/><path d="M620 120h60v95h-60z" fill="#2c2a2a"/><path d="M636 120V30" stroke="#2c2a2a" stroke-width="12"/><rect x="632" y="160" width="36" height="24" fill="#e0884a"/>`),
+()=>frame("Комната ожидания",interior("#4f625c","#4a3b30")+windowArt(40,35,120,110)+windowArt(560,35,120,110)+lamp(360,55)
+ +`<rect x="285" y="80" width="150" height="70" fill="#e6d8b8" stroke="#8a6445" stroke-width="5"/><path d="M300 130l35-25 30 10 25-22 30 8" fill="none" stroke="#823d42" stroke-width="3" stroke-dasharray="7 4"/><g fill="#8a5f3f"><rect x="190" y="160" width="340" height="14"/><rect x="190" y="185" width="340" height="14"/></g><path d="M210 160v65M360 174v51M510 160v65" stroke="#4d3525" stroke-width="10"/><path d="M430 218l32-6 6 18-32 6z" fill="#f3ead9"/><rect x="100" y="185" width="62" height="42" rx="5" fill="#7c4a3e"/><path d="M117 185v-10h28v10" fill="none" stroke="#3d2a22" stroke-width="5"/>`),
+()=>frame("Старое почтовое отделение",interior("#6a4b42","#3b2c26")
+ +`<g fill="#a47c55" stroke="#4d3525" stroke-width="3">${Array.from({length:18},(_,i)=>`<rect x="${40+(i%6)*40}" y="${40+Math.floor(i/6)*36}" width="40" height="36"/>`).join("")}</g><g fill="#f3ead9"><path d="M46 62h24v10H46zM128 98h24v10h-24zM208 134h24v10h-24zM246 62h20v10h-20z"/></g>`
+ +lamp(360,58)+`<rect x="430" y="40" width="230" height="56" fill="#e6d8b8"/><text x="545" y="76" text-anchor="middle" font-family="Georgia" font-size="24" letter-spacing="6" fill="#823d42">ПОЧТА</text><path d="M515 135c0 32 55 32 55 0s-38-28-38-5 22 20 22 6M570 135l30-18v36z" fill="none" stroke="#d6b77e" stroke-width="6"/><rect x="320" y="175" width="360" height="55" fill="#8a6445"/><rect x="310" y="165" width="380" height="13" fill="#b08a60"/><path d="M350 140h52v25h-52z" fill="#d7c4a5"/><path d="M350 140l26 16 26-16" fill="none" stroke="#7d6650" stroke-width="3"/>`),
+()=>frame("Гостиница «Последний приют»",interior("#3f4a5a","#46352c")+windowArt(50,40,130,105)
+ +`<rect x="245" y="24" width="230" height="36" fill="#e6d8b8"/><text x="360" y="48" text-anchor="middle" font-family="Georgia" font-size="16" fill="#3d2a22">ПОСЛЕДНИЙ ПРИЮТ</text>`+lamp(600,70)
+ +`<g fill="#c99b55">${Array.from({length:5},(_,i)=>`<circle cx="${285+i*38}" cy="92" r="6"/><path d="M${283+i*38} 97h4v24h-4zM${287+i*38} 112h8v4h-8z"/>`).join("")}</g><rect x="220" y="160" width="290" height="70" fill="#7c4a3e"/><rect x="208" y="150" width="314" height="14" fill="#b08a60"/><path d="M310 150l8-18 45 6 45-6 8 18z" fill="#f3ead9"/><path d="M363 138v12" stroke="#8a6445" stroke-width="2"/><path d="M455 150q0-20 20-20t20 20z" fill="#d6b77e"/><ellipse cx="620" cy="190" rx="48" ry="12" fill="#d9b566"/><path d="M595 188q0-34 25-34t25 34z" fill="#d9b566"/><path d="M597 180h46" stroke="#823d42" stroke-width="7"/>`),
+()=>frame("Архив станции",interior("#38332f","#2b221d")
+ +[30,530].map(x=>`<rect x="${x}" y="25" width="160" height="190" fill="#6b4c35"/>${Array.from({length:3},(_,r)=>Array.from({length:8},(_,i)=>`<rect x="${x+10+i*18}" y="${37+r*60+(i*7)%11}" width="14" height="${44-(i*7)%11}" fill="${["#b9a184","#7c4a3e","#536b5c","#b58a4e"][(i+r)%4]}"/>`).join("")).join("")}`).join("")
+ +lamp(360,70)+`<rect x="240" y="165" width="240" height="14" fill="#8a6445"/><path d="M260 179v48M460 179v48" stroke="#6b4c35" stroke-width="11"/><path d="M315 135h90v30h-90z" fill="#e6d8b8"/><path d="M315 135l45 20 45-20" fill="none" stroke="#8a7455" stroke-width="3"/><circle cx="360" cy="155" r="7" fill="#823d42"/>`)
+];
+// Свои картинки: положи файлы рядом с index.html. Нет файла — останется рисунок.
+const PICS=["duty","waiting","post","hotel","archive"];
+function pic(name){return `<img class="pic" alt="" src="${name}.jpg" data-name="${name}" onerror="nextPic(this)">`}
+function nextPic(img){
+  const tried=img.getAttribute("src").split(".").pop();
+  const next={jpg:"png",png:"jpeg",jpeg:"webp"}[tried];
+  if(next)img.src=img.dataset.name+"."+next;else img.remove();
+}
+const chapters=[
+{
+title:"Неучтённый груз",place:"Станция Вальдхейм",kind:"ЖУРНАЛ ДЕЖУРНОГО · ЛИСТ 08",
+intro:"В дежурной комнате пахнет мокрой шерстью, углём и бумагой. На столе лежит журнал прибытия. Одна строка перечёркнута, но чернила проступают сквозь бумагу.",
+doc:"Запись сделана в ночь прибытия отправления № 2512. Состав прибыл без опоздания. Груз принят в целости. Отправитель настоял на повторной проверке бирки и попросил не менять порядок вложенных документов. На полях дважды обведена одна и та же отметка: сначала её поставили криво, затем аккуратно исправили. Рядом приписка: «Не оставлять приблизительно, если можно сделать точно».",
+task:"Выбери объяснение, которое подтверждается сразу двумя деталями: повторной проверкой бирки и исправленной отметкой.",
+options:[
+"Отправитель несколько раз возвращался к оформлению и уточнял даже мелкие детали.",
+"Отправитель не знал, куда направляется посылка.",
+"Сотрудник станции перепутал два совершенно разных отправления."
+],
+answer:0,
+success:"Верно. Исправления оставил не рассеянный сотрудник, а сам отправитель — человек, которому важно, чтобы всё было на своём месте.",
+evidence:"Отправитель внимателен к деталям и, похоже, не может спокойно пройти мимо неточности.",
+after:"На полях журнала обнаружилась ещё одна фраза, написанная другим карандашом: «Просил сделать попроще. Потом добавил ещё три уточнения».",
+clue:"Характер: внимательность к мелочам, перфекционизм и привычка уточнять. На полях также есть крошечный оттиск — контур рогатого лица в маске."
+},
+{
+title:"Разорванный маршрут",place:"Комната ожидания",kind:"ПОЧТОВАЯ КАРТА · ФРАГМЕНТ",
+intro:"Под скамьёй обнаружилась открытка с картой старой железнодорожной ветки. Часть маршрута вырвана. На обороте осталась короткая запись неизвестного путешественника.",
+doc:"На открытке сохранилась часть схемы: от Вальдхейма линия идёт к развилке, затем — к зданию с почтовым рожком на вывеске. Дальше путь обрывается. На обороте почерк путешественника: «Не ищи самый короткий путь. Смотри на знак у двери: здесь принимали письма, а не уголь». В углу нарисованы четыре маленьких звена, соединённые в цепочку.",
+task:"Какую станцию обозначает сохранившаяся подсказка? Смотри не на направление ветки, а на назначение здания и знак у входа.",
+options:["Северный перевал","Старое почтовое отделение","Южная товарная ветка","Лесная платформа"],
+answer:1,
+success:"Маршрут восстановлен. Отправление действительно прошло через старое почтовое отделение.",
+evidence:"Неизвестный автор любит рассматривать задачу под неожиданным углом и не боится превращать мелочь в небольшое приключение.",
+after:"Внизу открытки — едва заметная приписка: «Если всё кажется слишком очевидным, вероятно, ты ещё не дочитал».",
+clue:"Характер: нестандартное мышление, любопытство и специфическое чувство юмора. На карте нарисованы четыре сцепленных звена — знак повторяется не случайно."
+},
+{
+title:"Архив потерянных писем",place:"Старое почтовое отделение",kind:"КАРТОТЕКА · РЕЕСТР МАРШРУТОВ",
+intro:"Почтовое отделение давно не принимает обычные посылки, но архивариус по-прежнему хранит старые карточки. На нужной полке обнаружены четыре марки — только одна совпадает с отметкой в реестре.",
+doc:"К реестру прикреплена записка: «Посетитель был вежлив, но довольно долго выбирал формулировку для сопроводительной карточки. Сказал, что слова должны звучать естественно, а не просто занимать место». К карточке прилип засушенный цветок — не украшение, а будто закладка. На обороте едва заметно: «Некоторые вещи красивы именно потому, что пережили своё время».",
+task:"Найди марку, соответствующую записи: северная линия, поезд, бордовый штемпель.",
+options:["Дом · зелёный штемпель","Поезд · бордовый штемпель","Луна · синий штемпель","Ёлка · золотой штемпель"],
+answer:1,
+success:"Совпадение найдено. Архив подтверждает: отправление шло по северной линии.",
+evidence:"Отправитель уделяет внимание не только внешним деталям, но и тому, как именно сформулирована мысль.",
+after:"Архивариус добавил от себя: «У некоторых людей даже короткая записка получается с характером. Эта была именно такой».",
+clue:"Характер: внимательность к формулировкам, сдержанная эстетика и выразительная манера общения. Между страниц сохранился засушенный цветок."
+},
+{
+title:"Гостевая книга",place:"Гостиница «Последний приют»",kind:"КНИГА ПОСТОЯЛЬЦЕВ · СТРАНИЦА 114",
+intro:"На старой гостиничной стойке лежит книга постояльцев. В ней нет имени отправителя, зато есть описание человека, который останавливался здесь на одну ночь и оставил несколько заметок.",
+doc:"«Предпочитает спокойные оттенки и вещи без лишнего шума. При этом утверждает, что у каждой вещи должна быть своя история. В разговоре легко переходит от серьёзной темы к шутке, которую понимаешь не сразу». На полях нарисован крошечный силуэт соломенной шляпы. Под ним фраза: «Не хочу быть героем. Герой поделится мясом, а я хочу съесть всё сам!»",
+task:"Администратор оставил четыре характеристики. Какая из них противоречит остальным записям?",
+options:["Любит сдержанную палитру и лаконичные вещи.","Обращает внимание на детали и оформление.","Считает, что чем больше случайных украшений, тем лучше.","Может неожиданно сменить тон разговора."],
+answer:2,
+success:"Именно так. Остальные записи складываются в довольно цельный портрет, а эта фраза явно выбивается.",
+evidence:"Внешняя сдержанность сочетается с ярким внутренним миром, вниманием к деталям и неожиданным юмором.",
+after:"На последней странице книги — заметка о четырёх повторяющихся знаках: лицо в маске, цветок, четыре сцепленных звена и соломенная шляпа. Администратор видел их по отдельности в разных бумагах, но не догадался, почему они собраны вместе.",
+clue:"Образ: сдержанный внешний стиль и более яркая, ироничная внутренняя сторона. На полях появляется силуэт соломенной шляпы."
+},
+{
+title:"Последняя подпись",place:"Архив станции",kind:"ПРИЛОЖЕНИЕ К ДЕЛУ · ЛИЧНЫЕ ЗНАКИ",
+intro:"В архивной папке обнаружился тонкий конверт без подписи. Внутри — лист с четырьмя рисунками. Теперь понятно, что прежние находки были не случайными украшениями: каждый знак оставлял след в одном из документов.",
+doc:"Архивариус собрал заметки на полях: «Демон в маске — у первой записи. Цветы, которые не увяли, — в старой карточке. Четыре звена держат путь вместе — на карте. А маленький пират в соломенной шляпе указывает не на владельца гостиницы, а на того, кто предпочитает идти своим курсом». Под текстом четыре силуэта, нарисованные одной рукой.",
+task:"Сопоставь четыре рисунка с подсказками из предыдущих глав. Какая комбинация полностью повторяет найденные знаки?",
+options:["Демон в маске · цветы · четыре звена · пират в соломенной шляпе","Корона · роза · якорь · цилиндр","Демон в маске · листья · четыре звена · капитан в треуголке","Маска · ёлка · цепь · луна"],
+answer:0,
+success:"Все четыре знака совпали. Теперь они складываются в личную подпись отправителя — не случайный набор картинок, а четыре детали одной истории.",
+evidence:"Демон в маске, цветы, четыре сцепленных звена и маленький пират в соломенной шляпе. Каждый знак был заранее оставлен в отдельном документе.",
+after:"На обороте листа обнаружена последняя фраза: «Я не хотел оставлять прямых ответов. Было бы слишком просто. Надеюсь, по дороге ты успела немного улыбнуться».",
+clue:"Четыре повторяющихся образа: демон в маске, цветы, сцепленные звенья и маленький пират в соломенной шляпе. Вместе они складываются в личную подпись."
+}
+];
+function documentBlock(c){return `<div class="document"><div class="doc-top"><span>${esc(c.kind)}</span><span>№ 2512</span></div><div class="doc-title">${esc(c.title)}</div><div class="doc-body">${esc(c.doc)}<p class="hand" style="margin-top:12px">— запись из архива Вальдхейма</p></div></div>`}
+function gameMarkup(i,c){
+let options=c.options.map((o,n)=>`<button class="option" data-answer="${n}">${esc(o)}</button>`).join("");
+const hints=[
+"Сравни две детали в журнале: отправитель сам попросил повторную проверку, а отметку исправили аккуратно. Ищи вариант, который объясняет обе детали, а не только одну.",
+"На фрагменте прямо сказано, что у двери был знак почтового отделения. Это место принимало письма, а не грузовые материалы.",
+"В записке важны три вещи: северная линия, изображение поезда и цвет штемпеля. Нужен вариант, в котором совпадают все три признака.",
+"Три характеристики поддерживают сдержанность, внимание к деталям и неожиданный юмор. Найди утверждение, которое выбивается из этого портрета.",
+"Вернись к предыдущим четырём документам: маска, цветок, четыре звена и соломенная шляпа появлялись там по одному. Здесь нужно собрать их вместе."
+];
+return `<div class="game-panel" id="game${i}"><div class="game-title">Проверка материалов · один верный ответ</div><p>${esc(c.task)}</p><div class="option-grid">${options}</div><div class="action-row"><button class="btn secondary" data-hint="${i}">Получить подсказку</button></div><div class="hint-box hidden" id="hint${i}">${hints[i]}</div><div class="feedback" aria-live="polite"></div></div>`;
+}
+function solvedMarkup(i,c){return `<div class="reveal"><div class="tag">Материал подтверждён</div><p><strong>${esc(c.success)}</strong></p><p>${esc(c.evidence)}</p><p class="muted">${esc(c.after)}</p><div class="hint-box"><b>Записано в блокнот.</b> ${esc(c.clue)}</div></div><div class="next-row"><button class="btn" data-view="${i<4?i+1:"final"}">${i<4?"Дальше: "+esc(chapters[i+1].place):"К заключению"} →</button></div>`}
+function renderEpisode(i){
+const c=chapters[i],done=state.solved.includes(i);
+return `<section class="paper-card"><div class="location">${locations[i]()}${pic(PICS[i])}<span>${esc(c.place)}</span></div><div class="tag">Материал дела · ${i+1} / 5</div><h2>${esc(c.title)}</h2><p>${esc(c.intro)}</p>${documentBlock(c)}${done?solvedMarkup(i,c):gameMarkup(i,c)}</section>`;
+}
+function notebook(){
+const count=state.solved.length;
+const notes=state.solved.map(i=>`<div class="evidence"><span class="num">0${i+1}</span><div><b>${esc(chapters[i].title)}</b><div class="small">${esc(chapters[i].clue)}</div></div></div>`).join("");
+return `<section class="notebook"><div class="tag">Личный блокнот следователя</div><h3>Досье № 2512</h3><p>Подтверждённых материалов: ${count} из 5.</p>${notes||'<p class="muted">Пока пусто. Каждая завершённая глава добавит сюда новую улику.</p>'}</section>`;
+}
+function suspectsBlock(){
+const remaining=CONFIG.suspects.filter(n=>!state.struck.includes(n));
+return `<section class="paper-card" id="suspects"><div class="tag">Круг подозреваемых</div><h2>Кому могло принадлежать отправление?</h2><p>Это рабочий список, а не отдельное испытание. Отмечай тех, кто по твоим наблюдениям не подходит под портрет. Нажми ещё раз, чтобы вернуть кандидата. Это только твои заметки: даже вычеркнутого человека можно будет выбрать в финале. К списку можно вернуться в любой момент через верхнюю навигацию.</p><p class="small">Не исключено: ${remaining.length} из ${CONFIG.suspects.length}</p><div class="suspects">${CONFIG.suspects.map(n=>`<button class="chip ${state.struck.includes(n)?"struck":""}" data-strike="${esc(n)}">${esc(n)}</button>`).join("")}</div></section>`;
+}
+function finalInvestigation(){
+const remaining=CONFIG.suspects;
+return `<section class="paper-card"><div class="location">${locations[4]()}${pic("archive")}<span>Архив станции</span></div><div class="tag">Заключение архивариуса</div><h2>Отправление восстановлено</h2><p>Маршрут восстановлен, записи сопоставлены, а повторяющиеся знаки наконец сложились в одну историю. Теперь у тебя есть достаточно сведений, чтобы сделать вывод.</p><div class="document"><div class="doc-title">Четыре знака на полях</div><p>Сначала это казалось случайными рисунками: оттиск демона в маске на журнале, засушенные цветы в старой карточке, четыре звена на карте и маленький пират в соломенной шляпе в гостевой книге. Но все они сделаны одной рукой — и каждый появился там, где оставался след неизвестного посетителя.</p><div class="symbol-strip"><div class="symbol"><span class="symbol-mark">👹</span><small>Демон в маске</small></div><div class="symbol"><span class="symbol-mark">❀</span><small>Цветы с необычной судьбой</small></div><div class="symbol"><span class="symbol-mark">${chainIcon}</span><small>Четыре сцепленных звена</small></div><div class="symbol"><span class="symbol-mark">🏴‍☠️</span><small>Пират в соломенной шляпе</small></div></div></div><p class="lead">Остался последний вопрос: кто всё это время собирал для тебя эту посылку?</p><p class="small">Выбери одного человека. После подтверждения изменить ответ уже не получится.</p><div class="suspects">${remaining.map(n=>`<button class="chip ${state.choice===n?"chosen":""}" data-choice="${esc(n)}">${esc(n)}</button>`).join("")}</div><button class="btn" id="submitChoice" ${state.choice?"":"disabled"}>Зафиксировать версию</button><div class="feedback" id="choiceFeedback"></div></section>`;
+}
+function finish(){
+return `<div class="finish"><div class="eyebrow">Дело № 2512 · закрыто</div><h1 class="brand">Твой выбор принят</h1><p class="lead">Ты восстановила маршрут, изучила документы и сделала свой вывод.</p><div class="letter"><div class="tag">Личное сообщение отправителя</div><p>Спасибо тебе за уделённое время. Мне было действительно приятно подготовить для тебя эту небольшую историю.</p><p>В новом году хочу пожелать тебе не терять блеск в глазах, продолжать заряжаться и заряжать людей вокруг себя. Ты большая молодец, и я искренне желаю, чтобы всё задуманное получилось.</p><p>Пусть впереди будет побольше поводов улыбаться, уютных вечеров и приятных неожиданностей.</p><p>С наступающим! Хорошо проведи корпоратив и январские праздники. ❤</p><p class="hand">Твой тайный отправитель</p></div><p class="small">Окончательная проверка личности отправителя состоится при вручении.</p></div>`;
+}
+function allowed(v){
+  if(["intro","notebook","suspects"].includes(v))return true;
+  if(v==="final")return state.solved.length===5;
+  return Number.isInteger(v)&&v>=0&&v<5&&v<=state.solved.length;
+}
+function current(){return state.solved.length===5?"final":state.solved.length}
+function navButton(v,label,title){return `<button data-view="${v}" title="${esc(title)}" class="${state.view===v?"active":""}" ${allowed(v)?"":"disabled"}>${label}</button>`}
+function intro(){
+  return `<header class="masthead"><div class="eyebrow">Архив северной железной дороги</div><div class="brand">Последнее отправление</div><div class="subtitle">A cozy santa mystery · зимнее дело № 2512</div></header>
+<div class="hero">${scene()}${pic("cover")}<div class="hero-caption">«Некоторые отправления находят адресата. Другие — помогают найти того, кто их отправил».</div></div>
+<section class="paper-card"><div class="tag">Уведомление о поступлении</div><h2>Дело принято к расследованию</h2><p class="lead">${esc(CONFIG.recipientMessage)}</p><p>Начальник станции просит восстановить маршрут, изучить архивные материалы и установить личность отправителя. Пять документов. Пять частей одной истории. Ни одного прямого ответа.</p><div class="stamp-mark">В РАБОТУ</div></section>
+<section class="paper-card"><div class="tag">Памятка следователю</div><h2>Что всегда под рукой</h2><p>Во время расследования наверху будут две кнопки. Открывать их можно в любой момент, прогресс при этом не потеряется.</p><div class="evidence-list"><div class="evidence"><div><b>Блокнот</b><div class="small">После каждой пройденной главы сюда записывается новая улика. Загляни, если захочешь освежить детали.</div></div></div><div class="evidence"><div><b>Подозреваемые</b><div class="small">Вычёркивай тех, кто не подходит под портрет. Нажми на имя ещё раз, чтобы вернуть. Это только твои заметки: в финале можно выбрать любого.</div></div></div></div></section>
+<div class="next-row"><button class="btn" data-view="${current()}">${state.solved.length?"Продолжить расследование":"Начать расследование"} →</button></div>`;
+}
+function screen(){
+  const v=state.view;
+  if(v==="intro")return intro();
+  const back=`<div class="next-row"><button class="btn" data-view="${current()}">← Вернуться к расследованию</button></div>`;
+  const top=`<header class="topbar"><div class="eyebrow">Дело № 2512</div><div class="brand">Последнее отправление</div></header>
+<nav class="case-nav">${chapters.map((c,i)=>navButton(i,i+1,c.title)).join("")}${navButton("final","Финал","Заключение")}<span class="sep"></span>${navButton("notebook","Блокнот","Личный блокнот")}${navButton("suspects","Подозреваемые","Круг подозреваемых")}</nav>
+<div class="progress-wrap"><span>ПРОГРЕСС ДЕЛА</span><div class="progress"><span style="width:${state.solved.length*20}%"></span></div><b>${state.solved.length}/5</b></div>`;
+  if(v==="notebook")return top+notebook()+back;
+  if(v==="suspects")return top+suspectsBlock()+back;
+  if(v==="final")return top+finalInvestigation();
+  return top+renderEpisode(v);
+}
+function go(v){
+  if(!allowed(v))return;
+  state.view=v;save();render();window.scrollTo({top:0,behavior:"instant"});
+}
+function render(){
+  if(state.finished){$("#app").innerHTML=finish();return}
+  if(!allowed(state.view))state.view="intro";
+  $("#app").innerHTML=screen()+`<footer class="footer"><p>Вальдхеймская станция · архивное дело № 2512</p><button class="link-btn" data-view="intro">Уведомление</button><button class="link-btn" id="copyLink">Скопировать ссылку</button><button class="link-btn" id="reset">Начать заново</button><p id="status"></p></footer>`;
+}
+let secretTaps=0;
+document.addEventListener("click",e=>{
+if(e.target.closest(".finish .eyebrow")){
+  if(++secretTaps>=5){secretTaps=0;state={...DEFAULT,solved:[],struck:[]};save();render();window.scrollTo(0,0)}
+  return;
+}
+const nav=e.target.closest("[data-view]");
+if(nav){const v=nav.dataset.view;go(/^\d+$/.test(v)?Number(v):v);return}
+const hint=e.target.closest("[data-hint]");
+if(hint){const box=$("#hint"+hint.dataset.hint);box.classList.toggle("hidden");hint.textContent=box.classList.contains("hidden")?"Получить подсказку":"Скрыть подсказку";return}
+const answer=e.target.closest("[data-answer]");
+if(answer){
+const panel=answer.closest(".game-panel"),i=Number(panel.id.replace("game","")),c=chapters[i];
+if(state.solved.includes(i))return;
+const selected=Number(answer.dataset.answer);
+if(selected===c.answer){
+state.solved.push(i);state.solved.sort((a,b)=>a-b);state.step=Math.max(state.step,i+1);save();render();
+}else{
+panel.querySelector(".feedback").textContent="Запись не сходится с остальными материалами. Попробуй сопоставить детали ещё раз.";
+answer.classList.add("wrong");
+}
+return;
+}
+const strike=e.target.closest("[data-strike]");
+if(strike){const n=strike.dataset.strike;state.struck=state.struck.includes(n)?state.struck.filter(x=>x!==n):[...state.struck,n];save();render();return}
+const choice=e.target.closest("[data-choice]");
+if(choice){state.choice=choice.dataset.choice;save();render();return}
+if(e.target.id==="submitChoice"){
+if(!state.choice)return;
+state.finished=true;save();render();window.scrollTo(0,0);return;
+}
+if(e.target.id==="reset"){
+if(confirm("Начать расследование заново? Весь прогресс будет сброшен.")){state={...DEFAULT,solved:[],struck:[]};save();render();window.scrollTo(0,0)}return;
+}
+if(e.target.id==="copyLink"){
+const status=$("#status");
+navigator.clipboard?.writeText(location.href).then(()=>status.textContent="Ссылка скопирована.").catch(()=>status.textContent="Скопируй адрес страницы из браузера.");
+}
+});
+state=load();render();
+</script>
+</body>
+</html>
